@@ -122,7 +122,7 @@ My four most-starred public repositories, excluding forks and this profile. Refr
 
 <!--RECENT_ACTIVITY:start-->
 
-1. ⭐ Starred [oblien/openship](https://github.com/oblien/openship)
+1. ⭐ Starred [camenduru/awesome-z-image-turbo](https://github.com/camenduru/awesome-z-image-turbo)
 2. ⭐ Starred [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)
 3. ⭐ Starred [digimata/quill](https://github.com/digimata/quill)
 4. ⭐ Starred [mattpocock/skills](https://github.com/mattpocock/skills)
